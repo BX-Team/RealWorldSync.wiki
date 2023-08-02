@@ -1,3 +1,6 @@
+## Guides
+* 📚 [[Setting up plugin]]
+
 ## Documentation
 * 📄 [[Config Files]]
 * 🖥️ [[Commands]]

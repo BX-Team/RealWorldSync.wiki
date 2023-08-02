@@ -1,5 +1,6 @@
 ## Guides
 * 📚 [[Setting up plugin]]
+* 🔁 [[Setting up time/weather sync]]
 
 ## Documentation
 * 📄 [[Config Files]]

@@ -3,6 +3,9 @@
   <p>Welcome to the plugin documentation for RealWorldSync! Please click through to the topic you'd like to read about.</p>
 </div>
 
+## Guides
+* 📚 [[Setting up plugin]]
+
 ## Documentation
 * 📄 [[Config Files]]
 * 🖥️ [[Commands]]

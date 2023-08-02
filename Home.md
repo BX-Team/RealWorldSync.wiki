@@ -8,6 +8,7 @@
 * 🔁 [[Setting up time/weather sync]]
 
 ## Documentation
+* ✍️ [[Placeholders]]
 * 📄 [[Config Files]]
 * 🖥️ [[Commands]]
 

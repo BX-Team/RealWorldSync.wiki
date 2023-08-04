@@ -18,3 +18,4 @@ Download latest jar file from [modrinth](https://modrinth.com/plugin/rws) or fro
 - Start your server again and enjoy RealWorldSync!
 
 # Next steps
+- [[Setting up time weather sync]]
